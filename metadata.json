@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Taktik Direktör: Avrupa Futbol Menajeri",
+  "description": "Türkiye Süper Lig ve Avrupa liglerinde 12 lig (1. ve 2. ligler), 6 ulusal kupa, derin taktiksel tahta, 2D canlı maç motoru, kulüp tesisleri ve kapsamlı transfer sistemi sunan futbol menajerlik oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
